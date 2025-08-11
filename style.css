@@ -1,0 +1,36 @@
+h1{
+    color: rgba(230, 51, 19, 0.998);
+    
+    text-align: center;
+    text-decoration: grey underline 4px;
+    text-transform: uppercase;
+    text-shadow: rgb(205, 12, 205) 2px 2px 5px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    letter-spacing: 3px;
+
+
+}
+img{
+    margin-left: 30%;
+    margin-right: 30%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    padding: 30px 30px 30px 30px;
+    border: 30px;
+    border-width: 20px;
+    border-radius: 3px;
+
+}
+body{
+    background-image: url(iimg5.avif);
+    background-size: cover;
+}
+h2{
+    text-align: center;
+    color: rgb(231, 233, 240);
+}
+p{
+    font-size: 20px;
+    word-spacing:7px ;
+    color:rgb(234, 14, 175)
+}
